@@ -1,0 +1,20 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qbg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#qbg)"/>
+  <circle cx="190" cy="150" r="130" fill="#60A5FA" fill-opacity="0.2"/>
+  <circle cx="1010" cy="650" r="170" fill="#93C5FD" fill-opacity="0.2"/>
+  <ellipse cx="600" cy="390" rx="290" ry="118" stroke="#DBEAFE" stroke-width="8"/>
+  <ellipse cx="600" cy="390" rx="190" ry="280" stroke="#BFDBFE" stroke-width="8" transform="rotate(22 600 390)"/>
+  <ellipse cx="600" cy="390" rx="190" ry="280" stroke="#BFDBFE" stroke-width="8" transform="rotate(-22 600 390)"/>
+  <circle cx="600" cy="390" r="34" fill="#F8FAFC"/>
+  <circle cx="887" cy="390" r="16" fill="#93C5FD"/>
+  <circle cx="445" cy="650" r="16" fill="#93C5FD"/>
+  <circle cx="743" cy="145" r="16" fill="#93C5FD"/>
+  <text x="110" y="700" fill="#EFF6FF" font-family="Manrope, Arial, sans-serif" font-size="62" font-weight="800">Quantum Computing</text>
+  <text x="110" y="750" fill="#DBEAFE" font-family="Manrope, Arial, sans-serif" font-size="31" font-weight="600">Optimization and simulation for advanced analytics</text>
+</svg>

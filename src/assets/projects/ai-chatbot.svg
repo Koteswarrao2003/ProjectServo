@@ -1,0 +1,23 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E7490"/>
+      <stop offset="1" stop-color="#155E75"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg5)"/>
+  <circle cx="220" cy="650" r="170" fill="#67E8F9" fill-opacity="0.2"/>
+  <circle cx="980" cy="160" r="140" fill="#22D3EE" fill-opacity="0.22"/>
+  <rect x="170" y="210" width="430" height="265" rx="28" fill="#CFFAFE"/>
+  <path d="M280 475L255 535L342 495" fill="#CFFAFE"/>
+  <rect x="600" y="320" width="430" height="265" rx="28" fill="#BAE6FD"/>
+  <path d="M900 590L935 650L850 610" fill="#BAE6FD"/>
+  <rect x="250" y="290" width="230" height="28" rx="10" fill="#0E7490"/>
+  <rect x="250" y="336" width="160" height="28" rx="10" fill="#0E7490"/>
+  <rect x="680" y="400" width="230" height="28" rx="10" fill="#155E75"/>
+  <rect x="680" y="446" width="185" height="28" rx="10" fill="#155E75"/>
+  <circle cx="600" cy="390" r="64" fill="#22D3EE"/>
+  <rect x="552" y="465" width="96" height="25" rx="12" fill="#22D3EE"/>
+  <text x="170" y="700" fill="#ECFEFF" font-family="Manrope, Arial, sans-serif" font-size="62" font-weight="800">AI Chatbot</text>
+  <text x="170" y="752" fill="#CFFAFE" font-family="Manrope, Arial, sans-serif" font-size="31" font-weight="600">NLP intent detection and academic support assistant</text>
+</svg>

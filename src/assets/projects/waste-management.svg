@@ -1,0 +1,21 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#115E59"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="230" cy="180" r="130" fill="#14B8A6" fill-opacity="0.24"/>
+  <circle cx="980" cy="620" r="170" fill="#2DD4BF" fill-opacity="0.2"/>
+  <rect x="180" y="250" width="190" height="280" rx="26" fill="#CCFBF1"/>
+  <rect x="415" y="290" width="190" height="240" rx="26" fill="#99F6E4"/>
+  <rect x="650" y="215" width="190" height="315" rx="26" fill="#5EEAD4"/>
+  <path d="M257 332L230 383H284L257 332Z" fill="#0F766E"/>
+  <path d="M490 382L463 433H517L490 382Z" fill="#0F766E"/>
+  <path d="M725 332L698 383H752L725 332Z" fill="#0F766E"/>
+  <rect x="820" y="295" width="210" height="145" rx="18" fill="#042F2E"/>
+  <path d="M850 390L900 350L940 380L995 325" stroke="#2DD4BF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="655" fill="#F0FDFA" font-family="Manrope, Arial, sans-serif" font-size="62" font-weight="800">Smart Waste Management</text>
+  <text x="180" y="712" fill="#CCFBF1" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="600">IoT route optimization and bin status tracking</text>
+</svg>
